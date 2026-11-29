@@ -1,0 +1,43 @@
+# 课程思政 · 思维工具微课（与网页教材中嵌入的微课一一对应）
+# 生成课件时，本章有微课的，会在对应小节末尾自动加一页“思维工具微课”，也可在底稿里写 !ideology 编号 指定位置。
+# 微课重做或换链接时只改这里：video 是网页教材里的视频路径（相对 site_url），cover 是封面截图。
+- id: C1
+  title: 你的照片，为什么存到了贵州？
+  tool: 权衡表
+  duration: '4:41'
+  summary: 照片为什么不存在离你最近的机房？用权衡表看懂“东数西算”背后的取舍。
+  chapter: 1
+  section: 1.1.2
+  section_title: 云计算的核心概念
+  video: assets/video/c1.mp4
+  cover: images/ideology/c1.jpg
+- id: C2
+  title: 虚拟机和容器，到底用哪个？
+  tool: 权衡表
+  duration: '4:29'
+  summary: 虚拟机和容器各有长短，用权衡表按需求选择隔离方式。
+  chapter: 2
+  section: 2.1.2
+  section_title: 虚拟机与容器的对比
+  video: assets/video/c2.mp4
+  cover: images/ideology/c2.jpg
+- id: C3
+  title: 一个小网站，要买十台服务器吗？
+  tool: 估个数量级
+  duration: '4:19'
+  summary: “每天十万人次”到底需要几台服务器？先估个数量级再花钱。
+  chapter: 4
+  section: 4.1.1
+  section_title: 搭建一个简单的网站
+  video: assets/video/c3.mp4
+  cover: images/ideology/c3.jpg
+- id: C4
+  title: 人走了，账号还在
+  tool: 先留退路
+  duration: '5:02'
+  summary: 离职员工的账号没人关，结果删掉了客户数据库：权限回收是必留的退路。
+  chapter: 5
+  section: 5.2.3
+  section_title: 职业道德规范与职业素养
+  video: assets/video/c4.mp4
+  cover: images/ideology/c4.jpg

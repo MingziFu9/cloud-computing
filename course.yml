@@ -21,6 +21,10 @@ lab_word: 实验
 frontier_title: 前沿视窗
 certificates: []
 
+slides:                               # 课件的课程特色（系列统一版式见 tools/make_slides.py）
+  family: 系统                        # 课程群：基础 / 系统 / 数据 / 模型 / 应用，决定主题色
+  prompt: "$"                         # 终端页的提示符
+
 chapters:
   - dir: 01-cloud-basics
     title: 云计算基础
