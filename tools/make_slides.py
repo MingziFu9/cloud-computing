@@ -1851,7 +1851,7 @@ class Deck:
             return 4
         if sd["title"] == "学习目标":
             return 1
-        if sd["title"] in ("下一章预告", "课程展望"):
+        if sd["title"] in ("下一章预告", "下一讲预告", "课程展望"):
             return 1
         return self.MINUTES.get(sd["type"], 2 if kinds & {"table", "mermaid", "code", "image"} else 1.5)
 
@@ -1911,7 +1911,7 @@ class Deck:
                 mapped = True
             elif sd["title"] == "学习目标":
                 self.goals_slide(sd)
-            elif sd["title"] in ("下一章预告", "课程展望"):
+            elif sd["title"] in ("下一章预告", "下一讲预告", "课程展望"):
                 if not has_exit:
                     self.exit_slide()
                     self.total += 2
