@@ -4,7 +4,7 @@
 - id: C1
   title: 你的照片，为什么存到了贵州？
   tool: 权衡表
-  duration: '4:41'
+  duration: '2:33'
   summary: 照片为什么不存在离你最近的机房？用权衡表看懂“东数西算”背后的取舍。
   chapter: 1
   section: 1.1.2
@@ -14,7 +14,7 @@
 - id: C2
   title: 虚拟机和容器，到底用哪个？
   tool: 权衡表
-  duration: '4:29'
+  duration: '2:51'
   summary: 虚拟机和容器各有长短，用权衡表按需求选择隔离方式。
   chapter: 2
   section: 2.1.2
@@ -24,7 +24,7 @@
 - id: C3
   title: 一个小网站，要买十台服务器吗？
   tool: 估个数量级
-  duration: '4:19'
+  duration: '2:31'
   summary: “每天十万人次”到底需要几台服务器？先估个数量级再花钱。
   chapter: 4
   section: 4.1.1
@@ -34,7 +34,7 @@
 - id: C4
   title: 人走了，账号还在
   tool: 先留退路
-  duration: '5:02'
+  duration: '2:16'
   summary: 离职员工的账号没人关，结果删掉了客户数据库：权限回收是必留的退路。
   chapter: 5
   section: 5.2.3

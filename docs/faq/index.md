@@ -123,4 +123,4 @@ description: 按类别整理的常见问题，每个答案都链接回教材正�
 
 ??? question "还想继续深入学习，下一步学什么？"
 
-    同学期的《大数据技术处理技术》会在 Hadoop 集群上真正运行 MapReduce 和 Spark；容器方向可以继续学 Kubernetes 并考 CKA；也可以在阿里云云起实验室里完成更多动手场景。
+    同学期的《大数据处理技术》会在 Hadoop 集群上真正运行 MapReduce 和 Spark；容器方向可以继续学 Kubernetes 并考 CKA；也可以在阿里云云起实验室里完成更多动手场景。
